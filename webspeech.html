@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Speech API Demo</title>
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        button{
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        #output{
+            font-size: 24px;
+            color: blue;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎤 Web Speech API Demo</h1>
+
+    <button id="startBtn">Start Listening</button>
+    <button id="speakBtn">Speak Text</button>
+
+    <h3>Recognized Text:</h3>
+    <p id="output">Say something...</p>
+
+    <input type="text" id="textInput"
+           placeholder="Enter text for speech">
+
+    <script src="webspeech.js"></script>
+
+</body>
+</html>
